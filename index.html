@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spam Email Classifier</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="/static/app.js" defer></script>
+</head>
+<body>
+    <main class="container">
+        <header class="header">
+            <h1>Spam Email Classifier</h1>
+            <p class="subtitle">Detect spam, phishing alerts, and scam messages in real time using NLP &amp; Machine Learning.</p>
+        </header>
+
+        <section class="card">
+            <label for="emailText" class="label">Email Content</label>
+            <textarea id="emailText" placeholder="Paste your email subject or body here..."></textarea>
+
+            <div class="samples">
+                <span>Quick Test:</span>
+                <button type="button" class="sample-btn" id="samplePhishBtn">Phishing Sample</button>
+                <button type="button" class="sample-btn" id="samplePromoBtn">Prize Scam Sample</button>
+                <button type="button" class="sample-btn" id="sampleHamBtn">Safe Email Sample</button>
+                <button type="button" class="sample-btn clear-link" id="clearBtn">Clear</button>
+            </div>
+
+            <button type="button" id="checkBtn" class="primary-btn">Analyze Email</button>
+
+            <div id="resultBox" class="result-box hidden" role="status" aria-live="polite">
+                <div id="resultTitle" class="result-title"></div>
+                <div id="resultConfidence" class="result-confidence"></div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

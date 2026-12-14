@@ -1,0 +1,81 @@
+label,text
+spam,URGENT: Your bank account has been suspended due to unusual login activity. Verify your identity immediately at http://secure-bank-alert-login.com
+spam,Security Alert: Someone tried to sign in to your account from a new device. Click here to reset your password now.
+spam,Final Warning: Your PayPal account will be permanently limited within 24 hours unless you confirm your billing details.
+spam,Action Required: Your Microsoft 365 password expires today. Keep your current password by logging in at http://ms-auth-update.net
+spam,Your Apple ID has been locked for security reasons. Visit http://appleid-support-verify.org to unlock your account.
+spam,"Notice from IRS: You are eligible for a tax refund of $1,420.00. Submit your bank routing details to receive your deposit."
+spam,DHL Express: Your package delivery failed due to an unpaid customs fee of $2.99. Pay here to reschedule delivery.
+spam,FedEx Notification: Unable to deliver parcel #884920. Confirm your shipping address and pay handling fee immediately.
+spam,"Amazon Security: Unauthorized purchase of $899.99 detected. If you did not authorize this order, click here to cancel immediately."
+spam,Netflix Billing: Your payment method was declined. Update your credit card information now to avoid service interruption.
+spam,Congratulations! You have been selected as our lucky winner of a brand new iPhone 16 Pro Max! Click here to claim your prize.
+spam,"WINNER! You won $10,000 cash in our monthly sweepstakes! Reply with your full name, address, and phone number to claim."
+spam,Free entry in 2 a weekly competition to win FA Cup final tickets! Text WIN to 80085 now to enter.
+spam,You have won a $500 Walmart Gift Card! Complete a short 30-second survey to redeem your reward before it expires.
+spam,Claim your FREE vacation to the Bahamas! All-inclusive resort stay for two. Call 1-800-555-0199 right now!
+spam,"Guaranteed personal loan up to $25,000 with 0% APR and no credit check! Apply online in 2 minutes and get cash today."
+spam,"Pre-approved credit card with $15,000 limit and zero annual fee! Click here to activate your card immediately."
+spam,"Make $3,500 a week working from home with no experience required! Start earning passive income today."
+spam,"Exclusive Crypto Opportunity: Turn $250 into $5,000 in 48 hours using our automated AI Bitcoin trading bot!"
+spam,Double your Ethereum instantly! Send ETH to our official giveaway address and receive 2x back automatically.
+spam,Hot singles in your city want to meet tonight! Create a free profile and start chatting instantly.
+spam,Lose 15 pounds in 2 weeks without diet or exercise! Doctors hate this one weird weight loss trick.
+spam,"Cheap prescription medications online! Up to 80% off Viagra, Cialis, and painkillers with discreet overnight shipping."
+spam,Your computer is infected with 5 dangerous viruses! Download PC Cleaner Pro now to remove malware immediately.
+spam,Warning: Your cloud storage is 99% full! Upgrade now and get 2TB free storage for life at http://cloud-promo-deal.xyz
+spam,INVOICE #99412 OVERDUE: Please open the attached zip file to view your outstanding balance and avoid legal action.
+spam,"Wire Transfer Pending: A sum of $4,500,000 USD has been inherited in your name. Contact Barrister James Cole for release."
+spam,"Get 90% OFF designer watches, sunglasses, and luxury handbags! Limited flash sale ends in 2 hours."
+spam,You have 1 new voicemail message from an unknown caller. Click http://voicemail-listen-now.info to play audio.
+spam,Earn free gift cards just by watching short videos! Sign up now and get a $50 welcome bonus instantly.
+spam,Urgent HR Memo: Please review the attached salary adjustment spreadsheet and confirm your credentials.
+spam,Your domain name registration is about to expire! Renew immediately at http://domain-renew-fast.biz to prevent suspension.
+spam,"Congratulations! Your email address was randomly picked to receive an exclusive $1,000 Visa Prepaid Card."
+spam,Stop paying high insurance rates! Compare quotes now and save up to 75% on auto insurance today.
+spam,Boost your website to #1 on Google overnight! Guaranteed SEO traffic package for just $19.99.
+spam,Verify your WhatsApp account backup now or lose all your chat history permanently. Tap link to confirm.
+spam,Special VIP Casino Bonus: Get 200 free spins and $500 deposit match! Play now and win big.
+spam,Your electricity bill payment failed. Avoid disconnection tonight by paying immediately through this secure link.
+spam,Alert: Unusual sign-in attempt on your Binance wallet. Click here to freeze withdrawals and secure funds.
+spam,Free iPad Air giveaway for the first 100 respondents! Enter your email and shipping details now.
+ham,"Hi Khaled, can we reschedule tomorrow's project meeting to 2:00 PM? Let me know if that works for you."
+ham,"Please find attached the lecture notes, slides, and lab instructions for next week's network security class."
+ham,"Hey, are we still meeting at the library around 5 PM to review the Python code before submission?"
+ham,Your order #4821 has been shipped via Aramex and is expected to arrive on Thursday afternoon.
+ham,Reminder: The cybersecurity seminar starts in 30 minutes in Hall B. Don't forget to bring your student ID.
+ham,Thanks for sending the updated report. I will review the changes tonight and share my feedback tomorrow morning.
+ham,Can you push the latest commit to the GitHub repository and send me the pull request link?
+ham,"Happy birthday! Wishing you a great year ahead filled with health, happiness, and success."
+ham,"Good morning team, here is the agenda for today's sprint planning call at 11:00 AM."
+ham,I reviewed your resume and portfolio. Are you available for a 20-minute technical interview on Wednesday?
+ham,Please submit your final graduation project documentation through the university portal before Friday at 11:59 PM.
+ham,"Hey mom, I just arrived at the station and I'm taking a cab home now. See you in 20 minutes."
+ham,Thank you for your purchase. Your monthly receipt for cloud hosting is attached as a PDF for your records.
+ham,Could you double-check the SQL query in module 4? It looks like one of the joins is returning duplicate rows.
+ham,Let's grab coffee after the exam tomorrow to celebrate finishing the semester!
+ham,"Your dentist appointment is confirmed for Monday, October 14 at 10:30 AM."
+ham,"Hi Sarah, I've shared the Google Drive folder with you so you can edit the presentation slides directly."
+ham,We noticed you opened a support ticket regarding API rate limits. Our engineering team is looking into it.
+ham,"Don't forget to buy milk, eggs, and bread on your way back from work today."
+ham,Here is the Zoom link for tonight's study group session. We'll be covering Wireshark packet analysis.
+ham,Congratulations on completing the course! Your digital certificate is now available in your dashboard.
+ham,I'll be running about 10 minutes late due to traffic on the bridge. Please go ahead and start without me.
+ham,Attached is the signed contract and project timeline we discussed during yesterday's call.
+ham,What time does the football match start tonight? Let me know if you want to watch it together.
+ham,Your flight booking reference is XYZ789. Online check-in opens 24 hours before departure.
+ham,"Hi Omar, thanks for helping me debug the FastAPI CORS issue earlier. Everything runs smoothly now."
+ham,Please remember to back up your virtual machine snapshots before running the kernel update.
+ham,"The cafeteria is closed for maintenance today, so let's order lunch from outside."
+ham,Can you verify if the server logs from yesterday are archived in the backup directory?
+ham,Welcome to the team! Here is your onboarding schedule for your first week at the company.
+ham,Just checking in to see how your exam preparation is going. Let me know if you need any past papers.
+ham,Your subscription renewal went through successfully. No further action is needed on your part.
+ham,I've updated the README file with installation instructions and API usage examples.
+ham,Are you free this weekend to help me move some boxes to the new apartment?
+ham,Here are the meeting minutes from today's discussion along with the assigned action items.
+ham,The library book you reserved is now ready for pickup at the main circulation desk.
+ham,"Thanks again for your hospitality yesterday, we really enjoyed dinner!"
+ham,Please review the pull request when you have a chance and merge it if everything looks good.
+ham,"Weather forecast says it will rain tomorrow morning, so remember to take an umbrella."
+ham,Let me know once you receive the package so I know it arrived safely.
